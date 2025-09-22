@@ -1,0 +1,101 @@
+.main-nav {
+  margin: 0 20px 0 0;
+
+  &__list {
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  &__link {
+    color: $color-black-russian;
+    display: flex;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 16px;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-royal-blue-1;
+    }
+  }
+
+  &__item {
+    position: relative;
+    &--last{
+      &:hover{
+.main-nav__sublist{
+         opacity: 1;
+    transform: translateY(0);
+   pointer-events: all;
+ z-index: 5;
+      }
+      }
+    }
+  }
+
+  &__sub-button {
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    cursor: pointer;
+
+    svg {
+      height: 20px;
+      width: 20px;
+    }
+   
+  }
+  &__sublist{
+    background-color: #FFFFFF;
+    box-shadow: 0px 4px 16px 0px rgba(35, 35, 50, 0.16);
+border-radius: 12px;
+display: flex;
+flex-direction: column;
+gap: 12px;
+left: 0;
+list-style: none;
+margin: 0;
+padding: 16px 20px;
+ min-width: 286px;
+    padding: 16px 20px;
+    position: absolute;
+    top: calc(100% + 25px);
+    transform: translateY(-10%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in, transform 0.3s ease-in;
+ z-index: 5;
+    @include vp-1023 {
+      position: relative;
+      transform: translateY(0);
+      opacity: 1;
+      background-color: transparent;
+      padding: 0;
+      gap: 40px;
+    }
+
+    &::before {
+      content: "";
+      height: 25px;
+      width: 100%;
+      position: absolute;
+      top: -25px;
+      left: 0;
+
+      @include vp-1023 {
+        display: none;
+      }
+    }
+  }
+
+ 
+  
+}
